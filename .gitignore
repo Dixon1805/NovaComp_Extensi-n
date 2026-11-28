@@ -1,0 +1,22 @@
+# Dependencias PHP
+/vendor/
+
+# Variables de entorno
+.env
+.env.*
+
+!.env.example
+
+# Logs
+*.log
+
+# Archivos temporales
+*.cache
+
+# IDE
+.idea/
+.vscode/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
