@@ -25,3 +25,4 @@ https://youtu.be/IQ22Nme9t0M
 Para abrir proyectos:<br>
 https://youtu.be/vwjbBLVzI4Q
 
+Nota 2: La carpeta que dice importador de contratos el archivo impcontratos es el index de la pagina y sirve para importar de archivos excel a las tablas de contratos y garantias (Garantias ya estaba creada en la base de datos novacomp como Guarantee, esa es la que modifica)
