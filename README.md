@@ -10,10 +10,10 @@ Una vez descargado el instalador lo inicia y acepta los permisos, después mostr
 <br>
 Una vez completada esta configuración inicial para abrir los proyectos ocupamos guardar los archivos en la carpeta xampp que según la instalación por defecto se gurda en la unidad local de la computadora, una vez en la carpeta xampp buscamos la carpeta llamada htdocs en esta carpeta guardaremos el proyecto o la carpeta que deseamos abrir una vez guardada ahi en nuestro navegador ponemos lo siguiente:
 <br>
-Si es una sola carpeta con los archivos php dentro: 
+Si es una sola carpeta con los archivos php dentro:<br>
 localhost/"Nombre de la carpeta"/"nombre del archivo que desea abrir".php 
 <br>
-Si es una carpeta con con subcarpetas y más proyectos: 
+Si es una carpeta con con subcarpetas y más proyectos:<br> 
 localhost/¨Nombre de la carpeta principal¨/¨Nombre de la subcarpeta¨/¨nombre del archivo¨.php 
 <br>
 y una vez hagamos cualquiera de esas dos busquedas podremos visualizar el proyecto<br>
