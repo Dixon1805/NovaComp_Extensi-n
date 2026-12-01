@@ -14,6 +14,4 @@ localhost/"Nombre de la carpeta"/"nombre del archivo que desea abrir".php
 Si es una carpeta con con subcarpetas y más proyectos: 
 localhost/¨Nombre de la carpeta principal¨/¨Nombre de la subcarpeta¨/¨nombre del archivo¨.php 
 <br>
-NOTA:(Siempre poner los nomres exactamente como los guardo y el ".php" si va a abrir un archivo php)
-<br>
 y una vez hagamos cualquiera de esas dos busquedas podremos visualizar el proyecto
